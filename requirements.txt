@@ -1,0 +1,21 @@
+# AutoGen 0.4 and dependencies
+# pip install -U "autogen-agentchat"
+
+# Ollama integration
+ollama>=0.1.0
+
+# Async support
+asyncio
+aiofiles
+
+# Logging and utilities
+colorlog>=6.0.0
+python-dotenv>=0.19.0
+
+# Data handling
+pydantic>=2.0.0
+typing-extensions>=4.0.0
+
+# File handling
+pathlib
+datetime
