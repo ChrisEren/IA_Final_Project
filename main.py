@@ -5,7 +5,7 @@ from autogen_agentchat.teams import DiGraphBuilder, GraphFlow
 from autogen_ext.models.ollama import OllamaChatCompletionClient
 
 client = OllamaChatCompletionClient(
-    model="deepseek-r1:14b",
+    model="deepseek-r1:32b-qwen-distill-q4_K_M",
     host="http://127.0.0.1:11434",
 )
 
@@ -19,7 +19,7 @@ writer = AssistantAgent(
                         4. 保持寫作風格自然流暢
                         5. 創作完成後，請明確標示「[初稿完成]」
                         6. 撰寫繁體中文的內容
-                    請專注於創作高質量的初稿內容。"""
+                    請專注於創作高品質的初稿內容。"""
 )
 
 editor_grammar = AssistantAgent(
@@ -68,7 +68,7 @@ reviewer = AssistantAgent(
     name="Reviewer",
     model_client=client,
     system_message= """你是一位最終審閱者。你的任務是：
-                        1. 綜合評估文章的整體質量
+                        1. 綜合評估文章的整體品質
                         2. 檢查是否符合原始要求
                         3. 進行最後的品質把關
                         4. 如需修改，提供具體的改善建議
